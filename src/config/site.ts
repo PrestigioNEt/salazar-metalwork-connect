@@ -4,11 +4,11 @@ export const siteConfig = {
   name: "Aluminios Salazar",
   legalName: "ALUMINIOS SALAZAR",
   email: "aluminiossalazar2019@gmail.com",
-  phone: normalizePhone(import.meta.env.VITE_PHONE_NUMBER),
-  whatsapp: normalizePhone(import.meta.env.VITE_WHATSAPP_NUMBER),
+  phone: normalizePhone(import.meta.env["VITE_PHONE_NUMBER"]),
+  whatsapp: normalizePhone(import.meta.env["VITE_WHATSAPP_NUMBER"]),
   base: "Región de Murcia",
   coverage: "Murcia y resto de España",
-  inquiryEndpoint: import.meta.env.VITE_INQUIRY_ENDPOINT ?? "",
+  inquiryEndpoint: import.meta.env["VITE_INQUIRY_ENDPOINT"] ?? "",
 } as const;
 
 export const navigation = [

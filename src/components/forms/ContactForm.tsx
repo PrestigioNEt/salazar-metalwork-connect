@@ -21,7 +21,7 @@ export function ContactForm() {
     submitting.current = true;
     setStatus("idle");
     try {
-      const result = await sendInquiry(siteConfig.inquiryEndpoint, { formType: "contacto", ...data, privacy: String(data.privacy) });
+      const result = await sendInquiry(siteConfig.inquiryEndpoint, { formType: "contacto", ...data, phone: data.phone ?? "", privacy: String(data.privacy) });
       if (result === "preview") {
         setPrepared(data);
         setStatus("preview");

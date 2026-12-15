@@ -63,7 +63,7 @@ export function Gallery() {
       </div>
 
       <Dialog open={selected !== null} onOpenChange={(open) => !open && setSelected(null)}>
-        <DialogContent className="max-w-6xl border-line-dark bg-graphite p-3 text-paper sm:rounded-sm" showCloseButton>
+        <DialogContent className="max-w-6xl border-line-dark bg-graphite p-3 text-paper sm:rounded-sm">
           {selected ? (
             <>
               <img src={selected.image} alt={selected.alt} className="max-h-[75vh] w-full object-contain" />
