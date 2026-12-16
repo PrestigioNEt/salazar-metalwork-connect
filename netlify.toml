@@ -1,0 +1,6 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Netlify activa automáticamente su adaptador durante la compilación.
+# Las rutas se renderizan en el servidor; no necesitan una redirección SPA.

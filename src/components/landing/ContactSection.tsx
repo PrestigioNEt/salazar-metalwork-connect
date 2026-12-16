@@ -33,7 +33,7 @@ export function ContactSection() {
           </Reveal>
           <Reveal delay={100}>
             <div className="bg-card text-card-foreground">
-              <div className="border-b border-line-light px-5 py-5 sm:px-7"><h3 className="text-xl font-medium">Consulta rápida</h3><p className="mt-1 text-sm text-muted-foreground">Te llevaremos a tu correo para completar el contacto.</p></div>
+              <div className="border-b border-line-light px-5 py-5 sm:px-7"><h3 className="text-xl font-medium">Consulta rápida</h3><p className="mt-1 text-sm text-muted-foreground">{siteConfig.inquiryEndpoint ? "Envía tu consulta para que podamos revisarla." : "Te llevaremos a tu correo para completar el contacto."}</p></div>
               <ContactForm />
             </div>
           </Reveal>

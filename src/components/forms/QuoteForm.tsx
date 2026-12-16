@@ -140,10 +140,12 @@ export function QuoteForm({ selectedService }: { selectedService: string }) {
 
   return (
     <form onSubmit={handleSubmit(onSubmit)} noValidate className="border border-line-light bg-card p-5 sm:p-8" aria-label="Formulario de solicitud de presupuesto">
-      <div className="mb-7 border-l-2 border-primary bg-muted p-4">
-        <p className="text-sm font-medium">Formulario en modo demostración</p>
-        <p className="mt-1 text-xs leading-5 text-muted-foreground">Sin una conexión configurada, no se envían ni se guardan datos: prepararemos un borrador para tu correo.</p>
-      </div>
+      {!siteConfig.inquiryEndpoint ? (
+        <div className="mb-7 border-l-2 border-primary bg-muted p-4">
+          <p className="text-sm font-medium">Formulario en modo demostración</p>
+          <p className="mt-1 text-xs leading-5 text-muted-foreground">Sin una conexión configurada, no se envían ni se guardan datos: prepararemos un borrador para tu correo.</p>
+        </div>
+      ) : null}
 
       <div className="grid gap-5 sm:grid-cols-2">
         <div>
